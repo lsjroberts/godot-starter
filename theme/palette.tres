@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="GamePalette" format=3 uid="uid://sgjhmitaq15u"]
+
+[ext_resource type="Script" uid="uid://cetf7piocxvek" path="res://theme/palette.gd" id="1_3saxq"]
+
+[resource]
+script = ExtResource("1_3saxq")
+foreground = Color(0.112, 0.112, 0.112, 1)
+metadata/_custom_type_script = "uid://cetf7piocxvek"

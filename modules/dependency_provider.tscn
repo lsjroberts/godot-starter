@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://ce38gf4og005h"]
+
+[ext_resource type="Script" uid="uid://xk2p3sgp5wcd" path="res://modules/dependency_provider.gd" id="1_mc0ye"]
+
+[node name="DependencyProvider" type="Node" unique_id=26692837]
+script = ExtResource("1_mc0ye")

@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://8tysenhncem6"]
+
+[ext_resource type="PackedScene" uid="uid://ce38gf4og005h" path="res://modules/dependency_provider.tscn" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://dlg06v3mmmih3" path="res://modules/dependency_registrar.tscn" id="2_h2yge"]
+[ext_resource type="PackedScene" uid="uid://b0bgrvge300iw" path="res://modules/example_one/example_one.tscn" id="3_h2yge"]
+
+[node name="Main" type="Node" unique_id=1991914669]
+
+[node name="DependencyRegistrar" parent="." unique_id=1742416186 instance=ExtResource("2_h2yge")]
+
+[node name="DependencyProvider" parent="." unique_id=26692837 node_paths=PackedStringArray("_dependency_registrar") instance=ExtResource("1_0xm2m")]
+_dependency_registrar = NodePath("../DependencyRegistrar")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1358034758]
+
+[node name="ExampleOne" parent="." unique_id=45228772 instance=ExtResource("3_h2yge")]
